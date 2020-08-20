@@ -1,11 +1,11 @@
 
 Ropsten
 ```
-token safe: 0x81f85886749cbbf3c2ec742db7255c6b07c63c69, 220062
-token list: 0x8619a5c5232c32bae63c442b905a27ae46598566, 688107
-voter list: 0x2c3979b51372f87b70568852f7b069e6d5411654, 339722
-token cashier with safe: 0x615322e6eb2457fb3ec97cb48e9db6a062874fd8, 981587
-transfer validator with token safe: 0x1f628b67aa1c68e63f7563c26475f4c22078d008, 1006837
+token safe: 0x1699a5e74dbf56ca68cf9297840fab5ebfa764b5, 220062
+token list: 0xf58504186567abdc99425865a25be8eeac69b990, 688107
+voter list: 0xeb8b4029e59ebeceebecdb075b456e5643681856, 339722
+token cashier with safe: 0x293b54deb9821469e7f0a41432ac17b31e77a3a5, 981587
+transfer validator with token safe: 0xd4f2eb4935bcac1143acd88c94ef1882fdda31b5, 1006837
 ```
 
 IoTeX
