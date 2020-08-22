@@ -10,11 +10,13 @@ transfer validator with token safe: 0xd4f2eb4935bcac1143acd88c94ef1882fdda31b5, 
 
 IoTeX
 ```
-minter pool: io1gq246wa6c2s5fmdq00npjd0na02k7utlya8f3k, 250084
-token list: io1p3m054tzfwx3u2nvdr2v23fj8g6ghnq8xzeuf4, 831235
-voter list: io1c9zwwp2vts432jnt50akgvrelpw3wkcmphh8wv, 402198
-burnable token cashier: io1q6qygf6pgsrzp0v3dckjs26r062n0533sm3sdu, 1199349
-validator with minter pool: io1a4skqwgz4ew2hut7xuseyy3fxdeauvxtatyk9z, 1214121
+minter pool: io1n2zwq3vl07t28mr3xsqr0urymzr9jp4p37vsxw, 250084
+token list: io1h7t2l5jauhn80uce2lhv8wmdht8lv6ycwg2m0h, 831235
+voter list: io1qf5x38y070cwd9zu5ajvatytmdhjp8tpwdhvck, 402198
+burnable token cashier: io13wc6uktte6ku6wz4gpcwxq08ulpwncp6dseggd, 1199349
+validator with minter pool: io1juvx5g063eu4ts832nukp4vgcwk2gnc5cu9ayd, 1214121
+
+burnable token: io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda (for token 0xad6d458402f60fd3bd25163575031acdce07538d in Ropsten)
 ```
 
 No voter or token whitelisted yet
