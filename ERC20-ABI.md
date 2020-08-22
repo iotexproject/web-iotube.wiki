@@ -1,3 +1,4 @@
+```
 [
     {
       "anonymous": false,
@@ -194,4 +195,5 @@
       "stateMutability": "nonpayable",
       "type": "function"
     }
-  ],
+  ]
+```
