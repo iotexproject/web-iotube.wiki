@@ -20,6 +20,7 @@ validator with minter pool: io10tyfdywjthf5pv609tdap8ff9hqp3hedk7ugya, 1214121
 Whitelisted Token
 ```
 burnable token: io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda (for token 0xad6d458402f60fd3bd25163575031acdce07538d in Ropsten)
+burnable token: io13ry2eexkg05mckdgzf9tjsvx5paqlcfjxsr0g6 (for token 0x06b1f21df2a8460e70cc3ce3af8dc1ee0e028112 in Ropsten)
 ```
 
 Whitelisted Witness
