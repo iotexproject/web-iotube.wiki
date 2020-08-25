@@ -2,17 +2,17 @@
 Ropsten
 ```
 token safe: 0x1699a5e74dbf56ca68cf9297840fab5ebfa764b5, 220062
-token list: 0xf58504186567abdc99425865a25be8eeac69b990, 688107
-voter list: 0xeb8b4029e59ebeceebecdb075b456e5643681856, 339722
-token cashier with safe: 0x293b54deb9821469e7f0a41432ac17b31e77a3a5, 981587
-transfer validator with token safe: 0xd4f2eb4935bcac1143acd88c94ef1882fdda31b5, 1006837
+token list: 0x0bcf446db694f440b37f7b4d5cbf70a203f754b4, 688107
+witness list: 0x42189cb1db5a74ea89db0298345ded43c8030b40, 339722
+token cashier with safe: 0x1f03bc73e7a67801b47e7e2035590439358547a2, 981587
+transfer validator with token safe: 0x0005DFA52B5E576212e4aef54837923D55d15D07, 1006837
 ```
 
 IoTeX
 ```
 minter pool: io1n2zwq3vl07t28mr3xsqr0urymzr9jp4p37vsxw, 250084
 token list: io1h7t2l5jauhn80uce2lhv8wmdht8lv6ycwg2m0h, 831235
-voter list: io1qf5x38y070cwd9zu5ajvatytmdhjp8tpwdhvck, 402198
+witness list: io1qf5x38y070cwd9zu5ajvatytmdhjp8tpwdhvck, 402198
 burnable token cashier: io13wc6uktte6ku6wz4gpcwxq08ulpwncp6dseggd, 1199349
 validator with minter pool: io1juvx5g063eu4ts832nukp4vgcwk2gnc5cu9ayd, 1214121
 ```
