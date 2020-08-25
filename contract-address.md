@@ -22,7 +22,7 @@ Whitelisted Token
 burnable token: io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda (for token 0xad6d458402f60fd3bd25163575031acdce07538d in Ropsten)
 ```
 
-Whitelisted Voter
+Whitelisted Witness
 ``` 
 io address: io1fpmluwv5hrzj7344qgfs5l2m7tjj8xuk6hg84x
 ethereum address: 0x4877fe3994B8C52f46b502130a7d5BF2E5239B96
