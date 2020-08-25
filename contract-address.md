@@ -11,10 +11,10 @@ transfer validator with token safe: 0x0005DFA52B5E576212e4aef54837923D55d15D07, 
 IoTeX
 ```
 minter pool: io1n2zwq3vl07t28mr3xsqr0urymzr9jp4p37vsxw, 250084
-token list: io1h7t2l5jauhn80uce2lhv8wmdht8lv6ycwg2m0h, 831235
-witness list: io1qf5x38y070cwd9zu5ajvatytmdhjp8tpwdhvck, 402198
-burnable token cashier: io13wc6uktte6ku6wz4gpcwxq08ulpwncp6dseggd, 1199349
-validator with minter pool: io1juvx5g063eu4ts832nukp4vgcwk2gnc5cu9ayd, 1214121
+token list: io13jj245s0st3fulygnx9dqgnx2uzv2ar4ueh3n0, 831235
+witness list: io1u95pfnmfazadmquruau62jwu6th5chpc9hqwne, 402198
+burnable token cashier: io1056lkra2st2yfy256s5ms8c29e0r3wek2u99wv, 1199349
+validator with minter pool: io10tyfdywjthf5pv609tdap8ff9hqp3hedk7ugya, 1214121
 ```
 
 Whitelisted Token
