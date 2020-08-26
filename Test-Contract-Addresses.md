@@ -1,5 +1,5 @@
 
-Ropsten
+Ropsten (ETH testnet)
 ```
 token safe: 0x1699a5e74dbf56ca68cf9297840fab5ebfa764b5, 220062
 token list: 0x0bcf446db694f440b37f7b4d5cbf70a203f754b4, 688107
@@ -8,7 +8,7 @@ token cashier with safe: 0x1f03bc73e7a67801b47e7e2035590439358547a2, 981587
 transfer validator with token safe: 0x0005DFA52B5E576212e4aef54837923D55d15D07, 1006837
 ```
 
-IoTeX
+IoTeX (testnet)
 ```
 minter pool: io1n2zwq3vl07t28mr3xsqr0urymzr9jp4p37vsxw, 250084
 token list: io13jj245s0st3fulygnx9dqgnx2uzv2ar4ueh3n0, 831235
