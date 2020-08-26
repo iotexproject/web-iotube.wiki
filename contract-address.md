@@ -17,10 +17,11 @@ burnable token cashier: io1056lkra2st2yfy256s5ms8c29e0r3wek2u99wv, 1199349
 validator with minter pool: io10tyfdywjthf5pv609tdap8ff9hqp3hedk7ugya, 1214121
 ```
 
-Whitelisted Token
+Whitelisted Token Pairs
 ```
-burnable token: io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda (for token 0xad6d458402f60fd3bd25163575031acdce07538d in Ropsten)
-burnable token: io13ry2eexkg05mckdgzf9tjsvx5paqlcfjxsr0g6 (for token 0x06b1f21df2a8460e70cc3ce3af8dc1ee0e028112 in Ropsten)
+io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda <-> 0xad6d458402f60fd3bd25163575031acdce07538d
+io13ry2eexkg05mckdgzf9tjsvx5paqlcfjxsr0g6 <-> 0x06b1f21df2a8460e70cc3ce3af8dc1ee0e028112
+io1gxzcl56028r2wvs5rwvsd96f4vz453qkaxxxch <-> 0x3606dcdc431869df4ad1816f2fa600ddedf184d6
 ```
 
 Whitelisted Witness
