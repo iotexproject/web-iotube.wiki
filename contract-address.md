@@ -21,7 +21,7 @@ Whitelisted Token Pairs
 ```
 io140p3vu4gtvqg545nek6ewx74u3fv9yyjt9gvda <-> 0xad6d458402f60fd3bd25163575031acdce07538d
 io13ry2eexkg05mckdgzf9tjsvx5paqlcfjxsr0g6 <-> 0x06b1f21df2a8460e70cc3ce3af8dc1ee0e028112
-io1gxzcl56028r2wvs5rwvsd96f4vz453qkaxxxch <-> 0x3606dcdc431869df4ad1816f2fa600ddedf184d6
+io1gxzcl56028r2wvs5rwvsd96f4vz453qkaxxxch <-> 0x3606dcdc431869df4ad1816f2fa600ddedf184d6 QTT
 ```
 
 Whitelisted Witness
