@@ -21,7 +21,7 @@ validator with minter pool: io15gk02svc640s4500drm8utsn6s3gzuhw8wwp5z, 1265194
 
 Whitelisted Token Pairs
 ```
-io1cx6pq7w7vgfgfs46av5kh3z9gcxglq3vf4263s <-> 0xd729d37c7157a49d94efeb10c2af12ad2e3782bf
+io1cx6pq7w7vgfgfs46av5kh3z9gcxglq3vf4263s xHTT <-> 0xd729d37c7157a49d94efeb10c2af12ad2e3782bf  HTT
 ```
 
 Whitelisted Witness
