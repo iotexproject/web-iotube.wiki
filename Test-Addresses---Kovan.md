@@ -23,6 +23,7 @@ Whitelisted Token Pairs
 ```
 io1cx6pq7w7vgfgfs46av5kh3z9gcxglq3vf4263s xHTT <-> 0xd729d37c7157a49d94efeb10c2af12ad2e3782bf  HTT
 io1cxd42m8j72nmy0mmruww82vnrgukdzuh0m3wm2 ioPAXG <-> 0x8a257b7892b59c251a6b21531cec21b043f54bd3 PAXG
+io1jw6eckew7wak75j7vzxldd5ma88n9pxkajecrw <-> 0x8807a4ab2342412adb97a170a7d2b677e7829f6b WETH
 ```
 
 Whitelisted Witness
