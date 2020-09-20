@@ -14,6 +14,7 @@ IoTeX (testnet)
 ```
 minter pool: io1n2zwq3vl07t28mr3xsqr0urymzr9jp4p37vsxw, 250084
 token list: io13jj245s0st3fulygnx9dqgnx2uzv2ar4ueh3n0, 831235
+shadow token list manager: io16532q2f2ahdtzjdutvguyhsyaawskf29ejuaws, 203044
 witness list: io1u95pfnmfazadmquruau62jwu6th5chpc9hqwne, 402198
 burnable token cashier: io1056lkra2st2yfy256s5ms8c29e0r3wek2u99wv, 1199349 (**deposit fee: 1 IOTX**)
 validator with minter pool: io15gk02svc640s4500drm8utsn6s3gzuhw8wwp5z, 1265194
