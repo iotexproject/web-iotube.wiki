@@ -3,11 +3,17 @@ https://kovan.etherscan.io/address/0xd729d37c7157a49d94efeb10c2af12ad2e3782bf
 
 Kovan (ETH testnet)
 ```
+witness list: 0xa68970a2067cd2f23997c24ac85fddb7dd7a3ded, 456180
+*Standard Token
 token safe: 0x8c254b49754047e6c44f8369cdbc312e7e3f59fc, 220062
 token list: 0x9f05ff0cbf3bf15dc1584781c86e70060dcae86f, 778784
-witness list: 0xa68970a2067cd2f23997c24ac85fddb7dd7a3ded, 456180
 token cashier with safe: 0x3cb88d3e4e9d6df7de96896697f7f726adcf8cee, 976871
 transfer validator with token safe: 0x6fe47c1deec9a888fe014b3de7b41b4b79b67359, 963386
+*Non-standard Token (USDT: 0x14e3430e6942ee60512996a035e6eadbf0090495)
+token safe: 0xe6b045a21b9c9e159aab5937d27e72fbe747987c, 220062
+token list: 0xc06e171757dceae6b3385d1273964e60978b39c4, 778784
+token cashier with safe: 0xdfc9befd69c6b3c5db9984ac2aabe3f81c885a3b, 976871
+transfer validator with token safe: 0x146706960d3fdfa6d6667c00978c2e03d4f0f7f4, 963386
 ```
 
 IoTeX (testnet)
