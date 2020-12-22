@@ -10,10 +10,10 @@ witness list: 0xa68970a2067cd2f23997c24ac85fddb7dd7a3ded, 456180
   token cashier with safe: 0x3cb88d3e4e9d6df7de96896697f7f726adcf8cee, 976871
   transfer validator with token safe: 0x6fe47c1deec9a888fe014b3de7b41b4b79b67359, 963386
 *Non-standard Token (USDT: 0x14e3430e6942ee60512996a035e6eadbf0090495)
-  token safe: 0xe6b045a21b9c9e159aab5937d27e72fbe747987c, 220062
+  token safe: 0x4ab53a8bf014d4ec10beaf438632d9f50cb05979, 220062
   token list: 0xc06e171757dceae6b3385d1273964e60978b39c4, 778784
-  token cashier with safe: 0xdfc9befd69c6b3c5db9984ac2aabe3f81c885a3b, 976871
-  transfer validator with token safe: 0x146706960d3fdfa6d6667c00978c2e03d4f0f7f4, 963386
+  token cashier with safe: 0x8bc854441ee8f7fd7587cf2c2efa3bd6f6a4dc2e, 976871
+  transfer validator with token safe: 0xacdf7aa62b276247b879992abb0749c2ba35446b, 963386
 ```
 
 IoTeX (testnet)
